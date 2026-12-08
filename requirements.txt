@@ -1,0 +1,3 @@
+# Optional: enables the bcrypt (cost 10) rate measurement.
+# The benchmark runs without it and reports bcrypt as not measured.
+bcrypt>=4.0
